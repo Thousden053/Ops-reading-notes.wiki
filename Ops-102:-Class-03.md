@@ -36,5 +36,7 @@ Relevance
 Works Cited
 BIOS: BIOS - basic input output system: BIOS setup and CMOS reset. Learn Computer Science. (2020, June 14). Retrieved January 24, 2023, from https://www.learncomputerscienceonline.com/bios/
 
+The startup sequence of a computer. Future Learn. Retrieved January 24, 2023, from https://www.futurelearn.com/info/courses/computer-systems/0/steps/53497
+
 Things I want to know more about
 - How to alter BIOS and what are the benefits if any?
