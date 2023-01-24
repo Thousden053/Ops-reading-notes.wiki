@@ -16,17 +16,17 @@
     + Boot up is complete when OS is fully operational
     
    
-+ Use analogies from your previous background to explain what happens during the booting process?**
++ **Use analogies from your previous background to explain what happens during the booting process?**
     + I am at a bit of a loss on this question. My best analogy would be to compare it to sleeping and waking up. As you sleep you don't forget what you know, but rather store it for use and as you wake, the lobes of your brain connect to perform functions. 
 
-+ What is the “Power On Self Test”?**
++ **What is the “Power On Self Test”?**
     + POST for short, checks internal hardware components for compatibility, connection, and errors before using BIOS to load OS. Beep codes will be played to determine fail symptom.
 
-+ What is the CMOS?**
++ **What is the CMOS?**
     + CMOS is the Complimentary Metal Oxide Semi Conductor, It is NVRAM (Non-Volatile RAM) ROMBIOS chip that keeps essential information when computer is turned off.
     + Information kept includes: Date, Time, and User setting preferences.
 
-+ What is the CMOS battery?**
++ **What is the CMOS battery?**
     + Battery that powers CMOS when power is turned off preventing loss of essential information.
     + If a failure occurs a Checksum Error will be displayed during boot up.
     + Checksum Error is displayed due to BIOS failure or reset, and most likely caused by failing battery if it wasn't previously replaced.
