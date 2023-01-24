@@ -2,6 +2,7 @@ Reading notes:
 
 
 Reading 01
+
 As this topic clearly demonstrates physical hacks of components can be just as dangerous as its software counterpart. Until recently physical hacks have been overlooked, and that complacency resulted in the implanting of chips that allowed the "door" to be opened to outside entities in many major servers used by U.S. companies. This compromises the security of any and all data inside these servers.
 
 How is a hardware hack different than a software hack?
