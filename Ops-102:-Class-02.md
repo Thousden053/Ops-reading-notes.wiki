@@ -31,4 +31,4 @@ The RAM is exactly like a part of our brain. The average human stores 7+/-2 piec
 The Storage drives act like our permanent memory bank in our brain.
 
 Things I want to know more about
-I want to learn more about the internal workings of how computers process information.
++ I want to learn more about the internal workings of how computers process information.
