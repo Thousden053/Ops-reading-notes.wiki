@@ -1,6 +1,6 @@
 # **Network Connectivity**
 
-+ + **What makes the Linksys WRT54GL famous?****
++ + **What makes the Linksys WRT54GL famous?**
     + An 11 year old router that still generates a multi million dollar revenue
     + Used for open source development
     + Has a loyal following like that of Linux
