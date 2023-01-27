@@ -14,7 +14,7 @@
     + Both were developed over a decade ago, yet users still desire them just like the WRT54GL router.
 
 
-+ **What does the “WRT54GL” stand for in the name?****
++ **What does the “WRT54GL” stand for in the name?**
     + Open source is in the name
     + L is for Linux, WRT stands for Wireless RouTer, 54 being the speed in Mbps and G for for 802.11g
 + **What did Linksys sell before routers?****
