@@ -1,4 +1,4 @@
-# **Network Connectivity**
+# **SOHO Networking**
 
 + + **What makes the Linksys WRT54GL famous?**
     + An 11 year old router that still generates a multi million dollar revenue
